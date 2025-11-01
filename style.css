@@ -1,0 +1,58 @@
+body{
+    font-family: "Happy Monkey";
+    text-align : center;
+    color : #ffffff;
+    background: linear-gradient(#a2d2ff,#EFB0C9);
+    text-shadow: 0px 0px 1px black;  
+}
+h1,h2,h3,h4,p{
+    text-shadow: 0px 0px 1px black;  
+}
+#img{
+    width: 300px;
+    border-radius: 50%;
+    border : 8px solid #EFB0C9;
+}
+#header{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+#age{
+    background-color: #EFB0C9;
+    padding : 5px 10px;
+    border-radius: 5px;
+    margin-bottom: 0px;
+}
+#date{
+    margin-top: 10px;
+    background-color: #EFB0C9;
+    padding : 5px 10px;
+    border-radius: 5px;
+    margin-bottom: 0px;
+}
+.gift-img{
+    margin-left: auto;
+    margin-right: auto;
+    background-image: url("gift-cover.webp");
+    background-size: cover;
+    width: 500px;
+    height: 500px;
+    border: 5px solid white;
+    border-radius: 13px;
+}
+.gift-sous{
+    margin-top: 0px;
+}
+.gift-title{
+    margin-bottom: 10px;
+}
+#img-1:hover{
+    background-image: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3l1c3FrbDN4M2dmM3JxdmR0ZnZmd3Q4YTUxZW91c3BvamhoaTV1ciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1DTBGm5Rfgymk/giphy.gif");
+    background-size: cover;
+}
+#img-2:hover{
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnM1ZHQ0M3hreWxncHMwZXdzOWd4NmFqbmgzNGkyN205Z2dvMmV2dyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/d3mlE7uhX8KFgEmY/giphy.gif");
+    background-size: cover;
+}
